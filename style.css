@@ -59,6 +59,7 @@ body {
     color: var(--white);
     padding: 2rem;
     text-align: center;
+    position: relative;
 }
 
 .title {
@@ -73,6 +74,21 @@ body {
 
 .title i {
     font-size: 1.8rem;
+}
+
+.brand {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 0.875rem;
+    opacity: 0.9;
+}
+
+.brand-text {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--border-radius-sm);
+    backdrop-filter: blur(10px);
 }
 
 .add-task-container {
